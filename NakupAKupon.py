@@ -40,7 +40,6 @@ while True:
     else:
         print("Tento tovar nie je dostupný alebo neexistuje.")
 
-# Zhrnutie nákupu
 print("\n--- ZHRNUTIE NÁKUPU ---")
 celkova_suma = 0
 
@@ -50,7 +49,6 @@ for polozka in kosik:
 
 print(f"Suma pred zľavou: {celkova_suma:.2f}€")
 
-# Volanie funkcie na zľavu
 celkova_suma = aplikujZlavu(celkova_suma)
 
 print(f"Spolu k úhrade: {celkova_suma:.2f}€")
